@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Form</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Event Registration</h1>
+
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Your Details</legend>
+
+        <label for="name">Name</label><br>
+        <input class="box" type="text" id="name" placeholder="Enter your name" required><br>
+
+        <label for="email">Email</label><br>
+        <input class="box" type="email" id="email" placeholder="Enter your email" required><br>
+
+        <label for="password">Password</label><br>
+        <input class="box" type="password" id="password" placeholder="Enter a password" required><br>
+
+        <label for="phone">Phone</label><br>
+        <input class="box" type="tel" id="phone" placeholder="03XX-XXXXXXX"><br>
+
+        <label for="date">Date of Birth</label><br>
+        <input class="box" type="date" id="date"><br>
+
+        <p>Gender</p>
+        <input type="radio" id="female" name="gender">
+        <label for="female">Female</label>
+        <input type="radio" id="male" name="gender">
+        <label for="male">Male</label>
+
+        <p>Interests</p>
+        <input type="checkbox" id="web">
+        <label for="web">Web</label>
+        <input type="checkbox" id="ai">
+        <label for="ai">AI</label>
+        <input type="checkbox" id="design">
+        <label for="design">Design</label>
+
+        <p><label for="event">Event</label></p>
+        <select class="box" id="event" required>
+          <option value="">Choose an event</option>
+          <option>Web Workshop</option>
+          <option>AI Session</option>
+          <option>Design Talk</option>
+        </select>
+
+        <p><label for="message">Message</label></p>
+        <textarea class="box" id="message" rows="4" placeholder="Write something"></textarea>
+      </fieldset>
+
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </form>
+  </main>
+</body>
+</html>
